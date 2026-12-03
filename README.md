@@ -28,10 +28,10 @@ Learning Cybersecurity Malware Analysis & Reverse Engineering 🔍<br>Practicing
 <a href="https://gcc.gnu.org" title="GCC"><img src="./assets/tiles/gcc.svg" width="62" alt="GCC"></a>
 <a href="https://www.kernel.org" title="Linux"><img src="./assets/tiles/linux.svg" width="62" alt="Linux"></a>
 <a href="https://www.kali.org" title="Kali Linux"><img src="./assets/tiles/kali.svg" width="62" alt="Kali Linux"></a>
-<a href="https://nmap.org" title="Nmap"><img src="./assets/tiles/nmap.svg" width="62" alt="Nmap"></a>
-<a href="https://www.wireshark.org" title="Wireshark"><img src="./assets/tiles/wireshark.svg" width="62" alt="Wireshark"></a>
 </p>
 <p align="left">
+<a href="https://nmap.org" title="Nmap"><img src="./assets/tiles/nmap.svg" width="62" alt="Nmap"></a>
+<a href="https://www.wireshark.org" title="Wireshark"><img src="./assets/tiles/wireshark.svg" width="62" alt="Wireshark"></a>
 <a href="https://www.openvas.org" title="OpenVAS"><img src="./assets/tiles/openvas.svg" width="62" alt="OpenVAS"></a>
 <a href="https://projectdiscovery.io/nuclei" title="Nuclei"><img src="./assets/tiles/nuclei.svg" width="62" alt="Nuclei"></a>
 <a href="https://github.com/sullo/nikto" title="Nikto"><img src="./assets/tiles/nikto.svg" width="62" alt="Nikto"></a>
