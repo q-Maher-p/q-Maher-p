@@ -41,7 +41,6 @@ Learning Cybersecurity Malware Analysis & Reverse Engineering 🔍<br>Practicing
 <a href="https://github.com/dnSpy/dnSpy" title="dnSpy"><img src="./assets/tiles/dnspy.svg" width="62" alt="dnSpy"></a>
 <a href="https://github.com/hasherezade/pe-bear" title="PE-bear"><img src="./assets/tiles/pebear.svg" width="62" alt="PE-bear"></a>
 <a href="https://www.malwarebytes.com" title="Malwarebytes"><img src="./assets/tiles/malwarebytes.svg" width="62" alt="Malwarebytes"></a>
-<a href="https://www.virustotal.com" title="VirusTotal"><img src="./assets/tiles/virustotal.svg" width="62" alt="VirusTotal"></a>
 </p>
 <p align="left">
 <a href="https://www.docker.com" title="Docker"><img src="./assets/tiles/docker.svg" width="62" alt="Docker"></a>
@@ -54,6 +53,7 @@ Learning Cybersecurity Malware Analysis & Reverse Engineering 🔍<br>Practicing
 <a href="https://www.torproject.org" title="Tor"><img src="./assets/tiles/tor.svg" width="62" alt="Tor"></a>
 <a href="https://ubuntu.com" title="Ubuntu"><img src="./assets/tiles/ubuntu.svg" width="62" alt="Ubuntu"></a>
 <a href="https://www.openssl.org" title="OpenSSL"><img src="./assets/tiles/openssl.svg" width="62" alt="OpenSSL"></a>
+<a href="https://www.virustotal.com" title="VirusTotal"><img src="./assets/tiles/virustotal.svg" width="62" alt="VirusTotal"></a>
 </p>
 
 # 📊 GitHub Stats:
