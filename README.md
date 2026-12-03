@@ -23,6 +23,9 @@ Learning Cybersecurity Malware Analysis & Reverse Engineering 🔍<br>Practicing
 <a href="https://openjdk.org" title="Java"><img src="./assets/tiles/java.svg" width="62" alt="Java"></a>
 <a href="https://learn.microsoft.com/powershell/" title="PowerShell"><img src="./assets/tiles/powershell.svg" width="62" alt="PowerShell"></a>
 <a href="https://www.gnu.org/software/bash/" title="Bash"><img src="./assets/tiles/bash.svg" width="62" alt="Bash"></a>
+<a href="https://www.gnu.org" title="GNU Project"><img src="./assets/tiles/gnu.svg" width="62" alt="GNU Project"></a>
+<a href="https://www.gnu.org/software/emacs/" title="GNU Emacs"><img src="./assets/tiles/emacs.svg" width="62" alt="GNU Emacs"></a>
+<a href="https://gcc.gnu.org" title="GCC"><img src="./assets/tiles/gcc.svg" width="62" alt="GCC"></a>
 <a href="https://www.kernel.org" title="Linux"><img src="./assets/tiles/linux.svg" width="62" alt="Linux"></a>
 <a href="https://www.kali.org" title="Kali Linux"><img src="./assets/tiles/kali.svg" width="62" alt="Kali Linux"></a>
 <a href="https://nmap.org" title="Nmap"><img src="./assets/tiles/nmap.svg" width="62" alt="Nmap"></a>
